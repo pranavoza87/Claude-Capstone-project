@@ -1,0 +1,21 @@
+- main [ref=e3]:
+  - heading "Task Manager" [level=1] [ref=e4]
+  - generic [ref=e5]:
+    - textbox "New task title" [ref=e6]
+    - generic [ref=e7]: Due date (optional)
+    - textbox "Due date (optional)" [ref=e8]
+    - button "Add" [active] [ref=e9]
+  - generic [ref=e10]:
+    - generic [ref=e11]: Search tasks by title
+    - searchbox "Search tasks by title" [ref=e12]
+    - generic [ref=e13]:
+      - checkbox "Show overdue only" [ref=e14]
+      - generic [ref=e15]: Show overdue only
+  - list [ref=e17]:
+    - listitem [ref=e18]:
+      - generic [ref=e19]: Visual overdue task
+      - generic [ref=e20]: todo
+      - time [ref=e21]: 2020-01-01
+      - generic [ref=e22]: Overdue
+      - button "Edit Visual overdue task" [ref=e23]: Edit
+      - button "Delete Visual overdue task" [ref=e24]: Delete
